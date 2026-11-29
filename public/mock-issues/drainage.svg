@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F7F8FA"/>
+  <rect x="0" y="310" width="800" height="190" fill="#E5E7EB"/>
+  <path d="M80 410 Q240 370 400 410 T720 410 L720 470 L80 470 Z" fill="#CBD5E1" stroke="#14325C" stroke-width="3"/>
+  <rect x="330" y="250" width="140" height="80" rx="8" fill="#FFFFFF" stroke="#14325C" stroke-width="4"/>
+  <line x1="355" y1="265" x2="355" y2="315" stroke="#14325C" stroke-width="4"/>
+  <line x1="385" y1="265" x2="385" y2="315" stroke="#14325C" stroke-width="4"/>
+  <line x1="415" y1="265" x2="415" y2="315" stroke="#14325C" stroke-width="4"/>
+  <line x1="445" y1="265" x2="445" y2="315" stroke="#14325C" stroke-width="4"/>
+  <rect x="36" y="36" width="245" height="40" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="52" y="61" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14325C">BLOCKED STORM DRAINAGE</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F7F8FA"/>
+  <rect x="0" y="360" width="800" height="140" fill="#E5E7EB"/>
+  <rect x="260" y="190" width="150" height="170" rx="10" fill="#FFFFFF" stroke="#14325C" stroke-width="4"/>
+  <rect x="250" y="172" width="170" height="22" rx="6" fill="#14325C"/>
+  <line x1="295" y1="220" x2="295" y2="335" stroke="#9CA3AF" stroke-width="4" stroke-linecap="round"/>
+  <line x1="335" y1="220" x2="335" y2="335" stroke="#9CA3AF" stroke-width="4" stroke-linecap="round"/>
+  <line x1="375" y1="220" x2="375" y2="335" stroke="#9CA3AF" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="470" cy="335" r="34" fill="#D1D5DB" stroke="#4B5563" stroke-width="3"/>
+  <circle cx="525" cy="348" r="28" fill="#E5E7EB" stroke="#4B5563" stroke-width="3"/>
+  <circle cx="425" cy="345" r="24" fill="#D1D5DB" stroke="#4B5563" stroke-width="3"/>
+  <rect x="36" y="36" width="230" height="40" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="52" y="61" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14325C">WASTE OVERFLOW SITE</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F7F8FA"/>
+  <path d="M0 320 L800 320 L800 500 L0 500 Z" fill="#E5E7EB"/>
+  <path d="M120 500 L340 220 L460 220 L680 500 Z" fill="#D1D5DB"/>
+  <path d="M395 240 L405 240 L412 310 L388 310 Z" fill="#FFFFFF"/>
+  <path d="M385 350 L415 350 L428 450 L372 450 Z" fill="#FFFFFF"/>
+  <ellipse cx="445" cy="375" rx="68" ry="26" fill="#4B5563" stroke="#14325C" stroke-width="4"/>
+  <ellipse cx="445" cy="379" rx="48" ry="14" fill="#1F2937"/>
+  <path d="M295 360 L325 270 L345 270 L375 360 Z" stroke="#14325C" stroke-width="4" fill="#FFFFFF"/>
+  <path d="M312 310 L358 310" stroke="#DC2626" stroke-width="6"/>
+  <rect x="36" y="36" width="220" height="40" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="52" y="61" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14325C">ROAD SURFACE DAMAGE</text>
+</svg>

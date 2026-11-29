@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F7F8FA"/>
+  <rect x="0" y="350" width="800" height="150" fill="#E5E7EB"/>
+  <path d="M140 280 L360 280 L360 315 L140 315 Z" fill="#FFFFFF" stroke="#14325C" stroke-width="4"/>
+  <path d="M410 280 L660 280 L660 315 L410 315 Z" fill="#FFFFFF" stroke="#14325C" stroke-width="4"/>
+  <path d="M385 260 Q405 220 425 260 Q405 280 385 260 Z" fill="#14325C" opacity="0.2" stroke="#14325C" stroke-width="3"/>
+  <ellipse cx="385" cy="365" rx="115" ry="24" fill="#CBD5E1" stroke="#14325C" stroke-width="3"/>
+  <rect x="36" y="36" width="245" height="40" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="52" y="61" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14325C">WATER PIPELINE LEAKAGE</text>
+</svg>
